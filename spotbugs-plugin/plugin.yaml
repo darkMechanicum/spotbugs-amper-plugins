@@ -1,0 +1,13 @@
+tasks:
+  check:
+    action: !org.jetbrains.amper.plugins.spotbugs.executeSpotbugs
+      settings: ${pluginSettings}
+      auxClasspath: ${module.compileClasspath}
+      auxJar: ${module.jar}
+      # TODO Get the relevant jar file.
+      testAuxClasspath: null
+      testAuxJar: null
+      sources: ${module.kotlinJavaSources}
+      # TODO Add to the settings.
+      spotbugsPluginsClasspath: [] 
+      resultReportPath: ${taskOutputDir}/spotbugsXml.xml

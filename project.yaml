@@ -1,0 +1,6 @@
+modules: 
+  - spotbugs-plugin
+  - sample-project
+
+plugins: 
+  - ./spotbugs-plugin

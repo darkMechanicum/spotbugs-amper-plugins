@@ -1,0 +1,4 @@
+product: jvm/lib
+
+plugins: 
+  spotbugs-plugin: enabled

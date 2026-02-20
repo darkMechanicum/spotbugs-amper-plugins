@@ -1,0 +1,7 @@
+product: jvm/amper-plugin
+
+pluginInfo:
+  settingsClass: org.jetbrains.amper.plugins.spotbugs.SpotbugsSettings
+
+dependencies:
+  - com.github.spotbugs:spotbugs:4.9.8
